@@ -1,0 +1,25 @@
+{
+  "name": "pbp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "belajar.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Salsabilary16/cashier.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Salsabilary16/cashier/issues"
+  },
+  "homepage": "https://github.com/Salsabilary16/cashier#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
